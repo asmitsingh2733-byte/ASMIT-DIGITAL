@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Asmit Digital</title>
+<style>
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#0a0a0a;
+    color:white;
+}
+header{
+    text-align:center;
+    padding:100px 20px;
+}
+h1{
+    font-size:60px;
+    color:#D4AF37;
+}
+p{
+    font-size:20px;
+}
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:15px 30px;
+    background:#D4AF37;
+    color:black;
+    text-decoration:none;
+    border-radius:8px;
+    font-weight:bold;
+}
+section{
+    padding:60px 20px;
+    max-width:1200px;
+    margin:auto;
+}
+.services{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+.card{
+    background:#1a1a1a;
+    padding:25px;
+    border-radius:12px;
+}
+footer{
+    text-align:center;
+    padding:30px;
+    border-top:1px solid #333;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>ASMIT DIGITAL</h1>
+    <p>Design • Market • Scale</p>
+    <p>Digital Marketing | Graphic Design | Video Editing</p>
+    <a href="#contact" class="btn">Get Free Consultation</a>
+</header>
+
+<section>
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Digital Marketing</h3>
+            <p>Social Media Marketing, Meta Ads & Lead Generation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Graphic Design</h3>
+            <p>Logos, Posters, Menus, Branding & Social Media Posts.</p>
+        </div>
+
+        <div class="card">
+            <h3>Video Editing</h3>
+            <p>Instagram Reels, YouTube Shorts & Promotional Videos.</p>
+        </div>
+
+        <div class="card">
+            <h3>Website Design</h3>
+            <p>Modern websites that generate leads and sales.</p>
+        </div>
+    </div>
+</section>
+
+<section>
+    <h2>Pricing</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Starter</h3>
+            <p>Starting ₹1,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Growth</h3>
+            <p>Starting ₹5,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Professional</h3>
+            <p>Starting ₹15,000</p>
+        </div>
+
+        <div class="card">
+            <h3>Enterprise</h3>
+            <p>₹50,000 - ₹1,00,000+</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: your@email.com</p>
+    <p>Phone: +91 XXXXXXXXXX</p>
+</section>
+
+<footer>
+    © 2026 Asmit Digital. All Rights Reserved.
+</footer>
+
+</body>
+</html>
